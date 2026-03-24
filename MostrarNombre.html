@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mostrar Nombre</title>
+</head>
+<body>
+    <form onsubmit="event.preventDefault(); mostrarNombre();" method="post">
+        <label for="name">Ingrese su nombre:</label>
+        <input type="text" id="name" name="name" required>
+        <button type="submit">Mostrar Nombre</button>
+    </form>
+    <p id="Nombre"></p>
+    <script>
+        function mostrarNombre() {
+            var name = document.getElementById("name").value;
+            document.getElementById("Nombre").innerText = "Hola, " + name + "!";
+        }
+    </script>   
+</body>
+</html>
